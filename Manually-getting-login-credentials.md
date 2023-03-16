@@ -7,14 +7,14 @@ This is a guide for getting login credentials manually, which is needed (for now
 2. Open up Developer Tools (Pressing Ctrl+Shift+I or F12 works, or you can use the browser menu) and go to the Network tab.
 3. In the "Filter URLs" bar, type "youtubei/v1" and select any result **except for ones which contain "log_event"**.
 4. In the "Headers" section, in the "Filter Headers" bar, type "cookie" and look for the entry that's just called "Cookie". Right click the entry and click "Copy Value".
-5. Inside of what you just copied, look for the values for "APISID", "HSID", "SAPISID", "SID", "SSID", and "VISITOR_INFO1_LIVE". For example, in VISITOR_INFO1_LIVE=xxxx, the value would be xxxx. Put them down somewhere.
+5. Inside of what you just copied, look for the values for "APISID", "HSID", "SAPISID", "SID", "SSID", and "VISITOR_INFO1_LIVE". For example, in VISITOR_INFO1_LIVE=xxxx, the value would be xxxx.
 
 ### Putting It Into QtTube
 1. Go to QtTube's data directory.
     - On Windows, this'll be in C:\Users\\{USER}\AppData\Local\QtTube.
     - On macOS, this'll be in ~/Library/Preferences/QtTube.
     - On Linux, this'll be in ~/.config/QtTube.
-2. Create a file called settings.ini.
+2. Create a file called store.ini.
 3. Inside of this file, put all the data you gathered in the last step in this format:
 ```ini
 [General]
